@@ -1,0 +1,98 @@
+.sync {
+  margin: 0 0 18px;
+}
+.sync summary span,
+.checkPlan {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sync .stack {
+  margin-top: 8px;
+}
+.sync[open] {
+  padding-bottom: 18px;
+}
+.checkPlan {
+  font-size: 13px;
+  color: var(--iris);
+  width: 100%;
+  justify-content: space-between;
+  min-height: 42px;
+  margin-top: -4px;
+  text-align: left;
+}
+.checkPlan strong {
+  font-size: 13px;
+  color: var(--sub);
+  font-weight: 580;
+}
+.checkPlan span {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+.checkPlan + .sub {
+  margin-top: 11px;
+}
+.compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.compare > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: white;
+  padding: 14px;
+}
+.compare span {
+  font-family: var(--head);
+  font-size: 26px;
+  letter-spacing: -0.04em;
+  font-weight: 730;
+}
+.compare small {
+  margin: 0;
+}
+.meter {
+  height: 9px;
+  background: #eceaf2;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.meter > div {
+  background: var(--iris);
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.24s ease-out;
+}
+.compare > div + div .meter > div {
+  background: #e48a50;
+}
+.decisionRow {
+  text-align: left;
+  justify-content: flex-start;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+.decisionRow svg:last-child {
+  margin-left: auto;
+}
+.stack > div > h2 + p {
+  margin-top: 9px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .meter > div {
+    transition: none;
+  }
+}
+@media (max-width: 340px) {
+  .segments button {
+    font-size: 12px;
+  }
+}

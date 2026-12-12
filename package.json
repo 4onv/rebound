@@ -1,0 +1,46 @@
+{
+  "name": "rebound",
+  "version": "1.1.0",
+  "description": "A local-first catch-up planner for students returning after an absence.",
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "build": "tsc && node scripts/assets.mjs && vite build && node scripts/extension.mjs",
+    "sync": "npm run build && cap sync",
+    "qa": "node tests/qa.mjs",
+    "relay": "node scripts/sync-server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/ios": "^8.7.1",
+    "@capacitor/preferences": "^8.0.1",
+    "@capacitor/share": "^8.0.3",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "chrono-node": "^2.10.3",
+    "lucide-react": "^1.90.0",
+    "onnxruntime-web": "^1.22.0",
+    "pdfjs-dist": "^5.7.284",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^6.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "playwright": "^1.57.0",
+    "prettier": "^3.10.2",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}
